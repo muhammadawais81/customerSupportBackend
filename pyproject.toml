@@ -1,0 +1,35 @@
+[project]
+name = "customerbackend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "FISTA Solutions", email = "muhammadawais9189@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "python-dotenv>=1.0.1",
+    "fastapi[standard]>=0.138.1",
+    "openai-agents>=0.17.7",
+    "openai>=1.0.0",
+    "sqlalchemy>=2.0.36",
+    "psycopg2-binary>=2.9.10",
+    "bcrypt>=4.3.0",
+    "python-jose[cryptography]>=3.3.0",
+    "python-multipart>=0.0.12",
+    "alembic>=1.14.0",
+    "pydantic-settings>=2.7.0",
+    "pypdf>=5.0.0",
+    "python-docx>=1.0.0",
+    "pandas>=2.0.0",
+    "pinecone>=5.0.0",
+    "httpx>=0.28.0",
+    "websockets>=14.0",
+]
+
+[project.scripts]
+customerbackend = "customerbackend:main"
+
+[build-system]
+requires = ["uv_build>=0.8.0,<0.9"]
+build-backend = "uv_build"
